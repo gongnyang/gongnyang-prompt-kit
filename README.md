@@ -4,6 +4,10 @@
 
 # 🐾 공냥 프롬프트 킷 VOL.2
 
+[![Socialistic에서 이미지 프롬프트 컴파일러 체험하기](https://socialistic.ai/api/embed/image-prompt-322921?lang=ko)](https://socialistic.ai/ko/skill/image-prompt-322921?utm_source=github&utm_medium=readme&utm_campaign=gpt-image-2-design-taste-social-leads&utm_content=badge)
+
+[설치 없이 웹에서 한 줄 요청 바로 컴파일해 보기](https://socialistic.ai/ko/skill/image-prompt-322921?utm_source=github&utm_medium=readme&utm_campaign=gpt-image-2-design-taste-social-leads&utm_content=hyperlink)
+
 **막연한 한마디를 gpt-image-2 완성 프롬프트로 컴파일하는 Claude Code 스킬.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE) &nbsp;![Claude Code Skill](https://img.shields.io/badge/Claude_Code-Skill-d97757) &nbsp;![target: gpt-image-2](https://img.shields.io/badge/target-gpt--image--2-1E4D40) &nbsp;![library: C1-C12 + P1-P12 + TP1-TP17](https://img.shields.io/badge/library-C1--C12_+_P1--P12_+_TP1--TP17-C19A6B)
